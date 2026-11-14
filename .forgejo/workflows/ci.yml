@@ -1,0 +1,11 @@
+name: CI
+
+on:
+  push:
+    branches: [main, staging]
+  pull_request:
+    branches: [main, staging]
+
+jobs:
+  checks:
+    uses: ScottyLabs/kennel/.forgejo/workflows/checks.yml@main

@@ -1,0 +1,17 @@
+# Environment Keys
+.env
+
+# Nix
+.pre-commit-config.yaml
+.scottylabs/
+result
+result-*
+
+# AI
+.cursor/
+.aider*
+.continue/
+.copilot/
+
+# OS
+.DS_Store
